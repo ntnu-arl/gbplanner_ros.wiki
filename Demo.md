@@ -32,7 +32,8 @@ cd <path/to/gbplanner2_ws>
 source devel/setup.bash
 roslaunch gbplanner smb_sim.launch
 ```
-A message saying the spawn_smb_model process has died may pop up, but as long as the pointcloud map is visible in rviz and the UI controls work this message can be safely ignored.
+A message saying the spawn_smb_model process has died may pop up, but as long as the pointcloud map is visible in rviz and the UI controls work this message can be safely ignored.  
+In Ubuntu 18.04 with ROS Melodic, the gazebo node might crash when running the ground robot simulation. In this case set the `gpu` parameter to false [here](https://github.com/ntnu-arl/smb_simulator/blob/6ed9d738ffd045d666311a8ba266570f58dca438/smb_description/urdf/sensor_head.urdf.xacro#L20).
 
 
 <img src="imgs/ui_smb.png" alt="rmf ui" width="700"/>  
