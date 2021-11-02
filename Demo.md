@@ -8,7 +8,7 @@ A simulation model of the environment used for the Final Event of the DARPA Subt
 Download the gazebo model from [here](https://drive.google.com/file/d/1Mx_JKNyx2MEwn56LM5KyP8Z3FM-4I6OS/view?usp=sharing) and extract in the `~/.gazebo/models` folder.
 
 
-A model of Resilient Micro Flyer quadrotor robot called RMF-Obelix (used by Team Cerberus in the DARPA Subterranean Challenge Final Event) is used with [RotorS](https://github.com/ntnu-arl/rotors_simulator/tree/dev/arl_planners_gazebo9) simulator.
+A model of Resilient Micro Flyer quadrotor robot called RMF-Obelix (used by Team Cerberus in the DARPA Subterranean Challenge Final Event) is used with [RotorS](https://github.com/ntnu-arl/rotors_simulator/tree/dev/rmf_obelix) simulator.
 
 To run the demo, source the ```gbplanner2_ws``` and launch the demo launch file with the following command:
 ```bash
