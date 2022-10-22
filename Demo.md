@@ -71,7 +71,9 @@ The ```Go Home``` button will trigger the homing manuever. Note that this will b
 ### 5. Plan to waypoint using the global graph
 To send the robot to a specific location in the map the ```Plan to Waypoint``` functionality can be used. This will plan a path to a point on the global graph closest to the given waypoint.
 
-First the waypoint (pink arrow) needs to be set using the ```2D nav goal``` button:  
+First, the current planning behavior needs to be stopped. Press the ```Stop Planner``` button.
+
+Second, the waypoint (pink arrow) needs to be set using the ```2D nav goal``` button:  
 <img src="imgs/ui_go_to_wp_set_goal.png" alt="ui_go_to_wp_set_goal" width="600"/>  
 
 Then clicking the ```Plan to Waypoint``` button will calculate the path and send it to the robot to follow.  
