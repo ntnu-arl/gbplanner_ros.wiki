@@ -12,6 +12,11 @@ The global planner is responsible for two tasks 1) repositioning the robot to a 
 ## Acknowledgements
 This open-source release is based upon work supported by a) the **Defense Advanced Research Projects Agency (DARPA)** under Agreement No. HR00111820045, b) the **Research Council of Norway project SENTIENT** (Project No. 321435), and c) the **USDA NIFA Award** 2020-67021-30754
 
+## Project contributing to the development of the planner
+- **DARPA Subterranean Challenge - The project in which the method was developed initially**
+- SENTIENT (Funding by Research Council of Norway)
+- DIGIFOREST (Funding through Horizon Europe)
+
 ## Contents
 For specific instructions please visit the respective pages:
 1. [Installation](Installation)
